@@ -77,7 +77,9 @@ Managed Server configuration
 
 Application validation
 
-📂 View WebLogic Project
+📂 [View WebLogic Project](https://github.com/kaustubhmahajan201-sketch/Middleware-Devops-automation-Projects/tree/main/Weblogic-14c-Installation)
+
+
 
 📖 Currently Learning
 
