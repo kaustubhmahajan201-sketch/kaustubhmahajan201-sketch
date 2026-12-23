@@ -1,102 +1,129 @@
-👋 Hi, I'm Kaustubh Mahajan
+⚙️ Middleware & DevOps Engineering Lab
 
-<p align="center">   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Middleware+Administrator;DevOps+%26+Automation+Enthusiast;WebLogic+%7C+Tomcat+%7C+Apache;Python+%7C+Ansible+%7C+Linux" alt="Typing SVG" /> </p>
+<p align="center">   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Building+Practical+Automation;Middleware+Administration;Infrastructure+Monitoring;Learning+by+Implementing" alt="Engineering Lab" /> </p>
 
-<p align="center">   <img src="https://img.shields.io/badge/Experience-4%2B%20Years-success?style=for-the-badge" />   <img src="https://img.shields.io/badge/Focus-DevOps-blue?style=for-the-badge" />   <img src="https://img.shields.io/badge/Role-Middleware%20Administrator-orange?style=for-the-badge" /> </p>
+<p align="center">   <img src="https://img.shields.io/badge/Repository-Engineering%20Lab-blue?style=for-the-badge" />   <img src="https://img.shields.io/badge/Projects-Hands--On-success?style=for-the-badge" />   <img src="https://img.shields.io/badge/Focus-Automation-orange?style=for-the-badge" /> </p>
 
-👨‍💻 About Me
+🔍 Repository Overview
 
-I'm a Middleware Administrator with 4 years of experience in application server administration, production support, troubleshooting, deployments, and infrastructure monitoring.
+This repository serves as a practical engineering lab for implementing, documenting and experimenting with middleware technologies and infrastructure automation.
 
-Currently expanding my knowledge in Python, Ansible, Linux, Git and DevOps automation.
+The objective is to turn technical concepts into working implementations, reusable scripts and step-by-step technical documentation.
 
-🔧 Working with enterprise middleware technologies.
+🧪 Engineering Projects
 
-🐍 Practising Python automation and scripting.
+01 | URL Monitoring & Health Check Automation
 
-⚙️ Learning Ansible for configuration management.
+<kbd>PYTHON</kbd> <kbd>MONITORING</kbd> <kbd>AUTOMATION</kbd>
 
-🚀 Building practical automation projects.
+Problem: Manually checking multiple application URLs is time-consuming and makes it difficult to maintain monitoring records.
 
-🎯 Working towards becoming a DevOps Engineer.
+Implementation: Developed a Python script to check URL availability, measure response time and capture HTTP status information.
 
-🛠️ Tech Stack & Tools
+Project components:
 
-Middleware & Web Servers
+URL monitoring script
 
-<p>
-  <img src="https://img.shields.io/badge/Oracle%20WebLogic-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/Apache%20Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black" />
-  <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
-</p>
+Response-time measurement
 
-Programming & Automation
+CSV execution reports
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
-</p>
+Error handling
 
-Operating Systems & DevOps
+Execution output and documentation
 
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</p>
+📂 Open Source Code & Documentation
 
-🚀 My Projects
+02 | Oracle WebLogic 14c Installation Lab
 
-🐍 1. Python – URL Monitoring & Health Check
+<kbd>ORACLE WEBLOGIC</kbd> <kbd>JAVA</kbd> <kbd>WINDOWS</kbd>
 
-An automation script that monitors website availability, measures response times, and records health-check results in CSV format.
+Objective: Document the installation and initial configuration of an Oracle WebLogic environment.
 
-Technologies: Python, CSV, HTTP Monitoring
+Implementation includes:
 
-📂 [View Python Project](https://github.com/kaustubhmahajan201-sketch/Middleware-Devops-automation-Projects/tree/main/Python/URL-Monitoring-Health-Check)
+JDK preparation
 
+WebLogic software installation
 
-☕ 2. Oracle WebLogic – Installation on Windows
+Domain configuration
 
-A practical installation and configuration walkthrough covering:
+Administration Server setup
 
-JDK configuration
-
-WebLogic installation
-
-Domain creation
-
-Administration Server
-
-Node Manager
+Node Manager configuration
 
 Managed Server configuration
 
-Application validation
+Installation screenshots and validation steps
 
-📂 [View WebLogic Project](https://github.com/kaustubhmahajan201-sketch/Middleware-Devops-automation-Projects/tree/main/Weblogic-14c-Installation)
+📂 Explore Installation Lab
 
+🗺️ Technical Roadmap
 
+Area
 
-📖 Currently Learning
+Planned implementation
 
-<p>   <img src="https://img.shields.io/badge/Python%20Automation-Learning-blue?style=flat-square" />   <img src="https://img.shields.io/badge/Ansible-Learning-red?style=flat-square" />   <img src="https://img.shields.io/badge/DevOps-Learning-green?style=flat-square" />   <img src="https://img.shields.io/badge/Git%20%26%20GitHub-Practice-orange?style=flat-square" /> </p>
+Python
 
-🎯 My Goal
+Server and URL monitoring automation
 
-To combine my middleware administration experience with automation and DevOps practices to build reliable, scalable and efficient infrastructure solutions.
+Ansible
 
-🤝 Connect With Me
+Middleware configuration automation
 
-<p>   <a href="https://github.com/kaustubhmahajan201-sketch">     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />   </a>   <a href="www.linkedin.com/in/kaustubh-mahajan-9584a2321">     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />   </a> </p>
+Linux
 
-<p align="center">   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="350" alt="Developer coding animation" /> </p>
+System health-check scripts
 
-<p align="center">   <b>⚡ Automate. Monitor. Deploy. Improve. ⚡</b> </p>
+Apache/Tomcat
 
-<p align="center">
-  ⭐ Thanks for visiting my GitHub portfolio!
-</p>
+Service monitoring and deployment
+
+WebLogic
+
+Domain and server administration automation
+
+DevOps
+
+Git-based automation workflows
+
+📁 Repository Organization
+
+Middleware-Devops-automation-Projects/
+│
+├── Python/
+│   └── URL-Monitoring-Health-Check/
+│       ├── url_health_check.py
+│       ├── README.md
+│       ├── PROJECT_DOCUMENTATION.md
+│       └── screenshot/
+│
+├── Weblogic-14c-Installation/
+│   ├── README.md
+│   ├── INSTALLATION_GUIDE.md
+│   └── screenshots/
+│
+└── README.md
+
+🔧 Development Approach
+
+Every project aims to follow a practical workflow:
+
+Identify a real administration or infrastructure problem.
+
+Design a technical solution.
+
+Implement and execute it in a lab environment.
+
+Validate the output and troubleshoot issues.
+
+Document the implementation with screenshots and results.
+
+📌 Project Status
+
+Projects and documentation are progressively being added and improved as the engineering lab grows.
+
+<p align="center">   <b>⚡ Learn → Build → Test → Automate → Improve</b> </p>
+
+<p align="center">   <a href="https://github.com/kaustubhmahajan201-sketch">     GitHub Profile   </a> </p>
